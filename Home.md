@@ -1,0 +1,1 @@
+Tato aplikace slouží k přípravě a přenosu dat nacházející se v Kroměříži.
